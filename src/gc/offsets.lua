@@ -76,10 +76,23 @@ local GRAVITY_CIRCUIT = {
             memcpy_head = "e80301cb090940923f0102eb22040054",
         },
     },
+    ["gravity-circuit-v1.1.0e-switch2"] = {
+        id = "gravity-circuit-v1.1.0e-switch2",
+        game = "gravity-circuit",
+        present = 0x239370,
+        mod0 = 0x8,
+        got_memcpy = 0x51a6e8,
+        sdk = GC_SDK_14_3_1,
+        expect = {
+            present_head = "fd7bbea9f44f01a9fd030091081700d0",
+            memcpy_head = "e80301cb090940923f0102eb22040054",
+        },
+    },
 }
 GRAVITY_CIRCUIT["gravity-circuit"] = {
     "gravity-circuit-v1.0",
     "gravity-circuit-v1.2.1",
+    "gravity-circuit-v1.1.0e-switch2",
 }
 
 -- Kingdom Rush (LÖVE 0.10.2, Switch) — offsets TBD
@@ -126,6 +139,7 @@ local KINGDOM_RUSH = {
 return {
     ["gravity-circuit-v1.0"] = GRAVITY_CIRCUIT["gravity-circuit-v1.0"],
     ["gravity-circuit-v1.2.1"] = GRAVITY_CIRCUIT["gravity-circuit-v1.2.1"],
+    ["gravity-circuit-v1.1.0e-switch2"] = GRAVITY_CIRCUIT["gravity-circuit-v1.1.0e-switch2"],
     ["gravity-circuit"] = GRAVITY_CIRCUIT["gravity-circuit"],
     ["kingdom-rush"] = KINGDOM_RUSH,
 }
